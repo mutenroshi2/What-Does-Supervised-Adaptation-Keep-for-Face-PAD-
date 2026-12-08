@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "padprobe"
+version = "0.1.0"
+description = "Probe what detector representations encode: dataset identity vs attack type"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Raghavendra Mudgalgundurao" }]
+dependencies = ["numpy", "scikit-learn", "torch"]
+
+[project.optional-dependencies]
+extract = ["pillow", "transformers", "timm", "open_clip_torch", "torchvision"]
+test = ["pytest"]
+
+[project.scripts]
+padprobe = "padprobe.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["padprobe*"]

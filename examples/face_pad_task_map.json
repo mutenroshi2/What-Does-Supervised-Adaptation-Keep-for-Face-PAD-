@@ -1,0 +1,7 @@
+{
+  "oulu_print": "print", "casia_print": "print", "msu_print": "print",
+  "replay_print": "print", "rmobile_print": "print", "siw_print": "print",
+  "oulu_replay": "replay", "msu_replay": "replay", "replay_replay": "replay",
+  "rmobile_replay": "replay", "siw_replay": "replay", "casia_screen": "replay",
+  "casia_cut": "cut", "deepfakes": "deepfake"
+}
